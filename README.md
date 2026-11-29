@@ -1,4 +1,4 @@
-![BenzConfig](Github/BenzConfig.png) 
+![BenzConfig](README/BenzConfig.png) 
 
 | Компонент | Минимальные требования | Рекомендуемые требования |
 | :--- | :--- | :--- |
