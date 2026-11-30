@@ -1,0 +1,91 @@
+<Window
+    x:Class="benzconfig.AlertWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:svgc="clr-namespace:SharpVectors.Converters;assembly=SharpVectors.Converters.Wpf"
+    Title="Внимание"
+    Width="420"
+    Height="210"
+    MouseLeftButtonDown="Window_MouseLeftButtonDown"
+    ResizeMode="NoResize"
+    Topmost="True"
+    WindowStartupLocation="CenterScreen"
+    WindowStyle="None">
+
+    <Border
+        Background="#0C0C0C"
+        BorderBrush="#1A1A1A"
+        BorderThickness="1">
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="40" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <Border Grid.Row="0" Background="#000000">
+                <Grid>
+                    <TextBlock
+                        x:Name="TitleText"
+                        Margin="15,0,0,0"
+                        VerticalAlignment="Center"
+                        FontFamily="Manrope"
+                        FontSize="14"
+                        Foreground="#787878"
+                        Text="Внимание" />
+
+                    <Button
+                        Width="40"
+                        Height="40"
+                        HorizontalAlignment="Right"
+                        Click="BtnClose_Click"
+                        Style="{StaticResource WindowClose}" />
+                </Grid>
+            </Border>
+
+            <Grid
+                Grid.Row="1"
+                Margin="10"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="95" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <svgc:SvgViewbox
+                    Grid.Column="0"
+                    Width="68"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Source="/Assets/Images/App.svg"
+                    Stretch="Uniform" />
+
+                <StackPanel Grid.Column="1" VerticalAlignment="Center">
+
+                    <TextBlock
+                        Margin="0,0,0,6"
+                        FontFamily="/Assets/Fonts/#Bai Jamjuree"
+                        FontSize="19"
+                        Foreground="#BABABA"
+                        Text="BenzConfig 2.5" />
+
+                    <TextBlock
+                        x:Name="MessageText"
+                        FontFamily="Manrope"
+                        FontSize="14"
+                        FontWeight="Regular"
+                        Foreground="#B4B4B4"
+                        Text="Программа уже запущена"
+                        TextWrapping="Wrap" />
+
+                </StackPanel>
+
+            </Grid>
+
+        </Grid>
+
+    </Border>
+
+</Window>

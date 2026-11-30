@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup Condition="'$(Configuration)'=='Release'">
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<UseWPF>true</UseWPF>
+		<SelfContained>true</SelfContained>
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<DebugType>none</DebugType>
+		<DebugSymbols>false</DebugSymbols>
+		<ApplicationIcon>Assets\Images\App.ico</ApplicationIcon>
+		<InvariantGlobalization>false</InvariantGlobalization>
+		<SatelliteResourceLanguages>ru;en</SatelliteResourceLanguages>
+		<Version>2.5.5</Version>
+		<FileVersion>2.5.5.0</FileVersion>
+		<AssemblyName>BenzConfig</AssemblyName>
+		<AssemblyTitle>BenzConfig</AssemblyTitle>
+		<AssemblyProduct>BenzConfig</AssemblyProduct>
+		<AssemblyCompany>NRG</AssemblyCompany>
+		<Copyright>© 2024 NRG'S. All rights reserved.</Copyright>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Resource Include="Assets\**\*" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="SharpVectors.Wpf" Version="1.8.6" />
+	</ItemGroup>
+
+</Project>
