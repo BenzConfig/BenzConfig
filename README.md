@@ -11,7 +11,7 @@
 ⚠️ **Важно:** Для запуска приложения, на вашем компьютере должен быть установлен [.NET Desktop Runtime 8.0](https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.30/dotnet-runtime-8.0.30-win-x64.exe)
 
 ### Запуск готовой программы
-1. Перейдите в раздел [Releases](../../releases) справа.
+1. Перейдите в раздел [Releases](../../releases) справа
 2. Скачайте последнюю версию сборки `BenzConfig 2.5.5.exe`
 3. Запустите `BenzConfig 2.5.5.exe`
 
