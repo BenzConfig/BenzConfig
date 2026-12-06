@@ -1,27 +1,29 @@
 ![BenzConfig](README/BenzConfig.png) 
 
-| Компонент | Минимальные требования | Рекомендуемые требования |
+### System Requirements
+
+| Component | Minimum | Recommended |
 | :--- | :--- | :--- |
-| **ОС** | Windows 10 (64-bit) | Windows 11 (64-bit) |
-| **Процессор** | 2 ядерный 1.6 ГГц (Intel Core i3, AMD Ryzen 3) | 4 ядерный 2.5 ГГц (Intel Core i5, AMD Ryzen 5) |
-| **Память (RAM)** | 4 ГБ | 4 ГБ или более |
-| **Видеокарта** | Встроенная (с поддержкой DirectX 9) | Встроенная (с поддержкой DirectX 12) |
-| **Диск** | ~250 МБ | 500 МБ |
+| **OS** | Windows 10 (64-bit) | Windows 11 (64-bit) |
+| **Processor** | Dual-core 1.6 GHz (Intel Core i3 / AMD Ryzen 3) | Quad-core 2.5 GHz (Intel Core i5 / AMD Ryzen 5) |
+| **Memory (RAM)** | 4 GB | 4 GB or more |
+| **Graphics** | Integrated (DirectX 9 compatible) | Integrated (DirectX 12 compatible) |
+| **Storage** | ~250 MB | 500 MB |
 
 ⚠️ **Важно:** Для запуска приложения, на вашем компьютере должен быть установлен [.NET Desktop Runtime 8.0](https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.30/dotnet-runtime-8.0.30-win-x64.exe)
 
 
-### Запуск готовой программы
-1. Перейдите в раздел [Releases](../../releases) справа
-2. Скачайте последнюю версию сборки `BenzConfig 2.5.5.exe`
-3. Запустите `BenzConfig 2.5.5.exe`
+### Getting Started (Pre-built Release)
+1. Go to the [Releases](../../releases) section on the right
+2. Download the latest executable (`BenzConfig 2.5.5.exe`)
+3. Run `BenzConfig 2.5.5.exe`
 
-### Сборка из исходного кода
-1. Склонируйте репозиторий или скачайте ZIP-архив с кодом
-2. Откройте файл решения `.sln` в **Visual Studio 2022** (или новее)
-3. Нажмите `Ctrl + Shift + B` для сборки проекта или `F5` для запуска
+### Building from Source
+1. Clone the repository or download the source code as a ZIP archive
+2. Open the `.sln` solution file in **Visual Studio 2022** (or newer)
+3. Press `Ctrl + Shift + B` to build the project or `F5` to run it
 
-### Технологии
+### Tech Stack
 
-* **Язык:** C#
-* **Фреймворк:** WPF (.NET)
+* **Language:** C#
+* **Framework:** WPF (.NET)
