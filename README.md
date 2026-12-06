@@ -4,7 +4,7 @@
 
 | Component | Minimum | Recommended |
 | :--- | :--- | :--- |
-| **OS** | Windows 10 (x64) | Windows 11 (x64) |
+| **OS** | Windows 10 x64 | Windows 11 x64 |
 | **CPU** | Dual-core 1.6 GHz | Quad-core 2.5 GHz |
 | **RAM** | 4 GB | 4 GB+ |
 | **GPU** | DirectX 9 compatible | DirectX 12 compatible |
