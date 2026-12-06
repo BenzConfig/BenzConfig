@@ -4,6 +4,24 @@
 
 | Component | Minimum | Recommended |
 | :--- | :--- | :--- |
+| **OS** | Windows 10 (x64) | Windows 11 (x64) |
+| **CPU** | Dual-core 1.6 GHz | Quad-core 2.5 GHz |
+| **RAM** | 4 GB | 4 GB+ |
+| **GPU** | DirectX 9 compatible | DirectX 12 compatible |
+| **Storage** | 250 MB | 500 MB |
+
+### System Requirements
+* **OS:** Windows 10 / 11 (x64)
+* **CPU:** Dual-core 1.6 GHz or higher
+* **RAM:** 4 GB+
+* **GPU:** DirectX 9+ compatible
+* **Storage:** 250 MB free space
+
+
+
+
+| Component | Minimum | Recommended |
+| :--- | :--- | :--- |
 | **OS** | Windows 10 64-bit | Windows 11 64-bit |
 | **Processor** | Dual-core 1.6 GHz (Intel Core i3 / AMD Ryzen 3) | Quad-core 2.5 GHz (Intel Core i5 / AMD Ryzen 5) |
 | **Memory (RAM)** | 4 GB | 4 GB or more |
