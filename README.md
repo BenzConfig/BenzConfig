@@ -4,7 +4,7 @@
 
 | Component | Minimum | Recommended |
 | :--- | :--- | :--- |
-| **OS** | Windows 10 (64-bit) | Windows 11 (64-bit) |
+| **OS** | Windows 10 64-bit | Windows 11 64-bit |
 | **Processor** | Dual-core 1.6 GHz (Intel Core i3 / AMD Ryzen 3) | Quad-core 2.5 GHz (Intel Core i5 / AMD Ryzen 5) |
 | **Memory (RAM)** | 4 GB | 4 GB or more |
 | **Graphics** | Integrated (DirectX 9 compatible) | Integrated (DirectX 12 compatible) |
@@ -14,7 +14,7 @@
 
 ### Getting Started (Pre-built Release)
 1. Go to the [Releases](../../releases) section on the right
-2. Download the latest executable (`BenzConfig 2.5.5.exe`)
+2. Download the latest executable `BenzConfig 2.5.5.exe`
 3. Run `BenzConfig 2.5.5.exe`
 
 ### Building from Source
