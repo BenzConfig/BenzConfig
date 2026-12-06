@@ -13,11 +13,7 @@
 ⚠️ **Важно:** Для запуска приложения, на вашем компьютере должен быть установлен [.NET Desktop Runtime 8.0](https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.30/dotnet-runtime-8.0.30-win-x64.exe)
 
 > [!IMPORTANT]
-> You must have **.NET Desktop Runtime 8.0** installed on your computer to run this application.
->
-> ⚠️ **Important:** You must have **.NET Desktop Runtime 8.0** installed on your computer to run this application.
-
-
+> You must have [.NET Desktop Runtime 8.0](https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.30/dotnet-runtime-8.0.30-win-x64.exe) installed on your computer to run this application.
 
 ### Getting Started (Pre-built Release)
 1. Go to the [Releases](../../releases) section on the right
