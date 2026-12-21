@@ -4,11 +4,11 @@
 
 | Component | Minimum | Recommended |
 | :--- | :--- | :--- |
-| **OS** | Windows 10 x64 | Windows 11 x64 |
-| **CPU** | Dual-core 1.6 GHz | Quad-core 2.5 GHz |
-| **RAM** | 4 GB | 4 GB+ |
-| **GPU** | DirectX 9 compatible | DirectX 12 compatible |
-| **Storage** | 250 MB | 500 MB |
+| **OS** | Windows 10 x64 (version 1607 or later) | Windows 10 / Windows 11 x64 |
+| **CPU** | 64-bit Dual-core 1.0 GHz | 64-bit Dual-core 1.8 GHz or faster |
+| **RAM** | 2 GB (app uses ~50–85 MB) | 4 GB+ |
+| **GPU** | DirectX 9.0c compatible (Shader Model 2.0) | DirectX 11 / 12 compatible |
+| **Storage** | 20 MB (+ ~160 MB for .NET Runtime) | 200 MB |
 
 > ⚠️ **Important:** You must have [.NET Desktop Runtime 8.0](https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/8.0.34/windowsdesktop-runtime-8.0.34-win-x64.exe) installed on your computer to run this application.
 
