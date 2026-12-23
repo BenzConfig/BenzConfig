@@ -7,10 +7,10 @@
     <Style x:Key="Inputs" TargetType="TextBox">
 
         <Setter Property="Height" Value="40" />
-        <Setter Property="Background" Value="#191919" />
+        <Setter Property="Background" Value="#141414" />
         <Setter Property="Foreground" Value="#EAEAEA" />
         <Setter Property="BorderThickness" Value="1" />
-        <Setter Property="BorderBrush" Value="#3E403F" />
+        <Setter Property="BorderBrush" Value="#383838" />
         <Setter Property="MaxLength" Value="10" />
         <Setter Property="VerticalContentAlignment" Value="Center" />
         <Setter Property="CaretBrush" Value="#777777" />
@@ -19,30 +19,25 @@
         <Setter Property="Template">
 
             <Setter.Value>
-
                 <ControlTemplate TargetType="TextBox">
-
                     <Grid>
-
                         <Border
                             x:Name="Border"
                             Background="{TemplateBinding Background}"
                             BorderBrush="{TemplateBinding BorderBrush}"
                             BorderThickness="{TemplateBinding BorderThickness}"
                             CornerRadius="5" />
-
                         <!--  Текст  -->
                         <ScrollViewer
                             x:Name="PART_ContentHost"
                             Margin="5,0,5,0"
                             VerticalAlignment="Center" />
 
-                        <!--  Watermark  -->
                         <TextBlock
                             x:Name="Watermark"
                             Margin="8,0,0,0"
                             VerticalAlignment="Center"
-                            Foreground="#666666"
+                            Foreground="#797979"
                             IsHitTestVisible="False"
                             Text="Введите данные"
                             Visibility="Collapsed" />
@@ -50,41 +45,29 @@
                     </Grid>
 
                     <ControlTemplate.Triggers>
-
                         <MultiTrigger>
-
                             <MultiTrigger.Conditions>
-
                                 <Condition Property="Text" Value="" />
                                 <Condition Property="IsKeyboardFocusWithin" Value="False" />
-
                             </MultiTrigger.Conditions>
-
                             <Setter TargetName="Watermark" Property="Visibility" Value="Visible" />
 
                         </MultiTrigger>
 
                         <!--  Focus  -->
                         <Trigger Property="IsKeyboardFocused" Value="True">
-
-                            <Setter TargetName="Border" Property="BorderBrush" Value="#555555" />
-
+                            <Setter TargetName="Border" Property="BorderBrush" Value="#454545" />
                         </Trigger>
 
                         <!--  Hover  -->
                         <Trigger Property="IsMouseOver" Value="True">
-
-                            <Setter TargetName="Border" Property="BorderBrush" Value="#555555" />
-
+                            <Setter TargetName="Border" Property="BorderBrush" Value="#454545" />
                         </Trigger>
 
                         <!--  Disabled  -->
                         <Trigger Property="IsEnabled" Value="False">
-
                             <Setter TargetName="Border" Property="BorderBrush" Value="#2A2A2A" />
-
                             <Setter Property="Foreground" Value="#777777" />
-
                         </Trigger>
 
                     </ControlTemplate.Triggers>
@@ -94,15 +77,13 @@
             </Setter.Value>
 
         </Setter>
-
     </Style>
 
     <Style x:Key="Calculate" TargetType="Button">
 
         <Setter Property="Cursor" Value="Hand" />
         <Setter Property="Height" Value="40" />
-        <Setter Property="Background" Value="#191919" />
-
+        <Setter Property="Background" Value="#141414" />
         <Setter Property="Foreground">
 
             <Setter.Value>
@@ -114,9 +95,8 @@
             </Setter.Value>
 
         </Setter>
-
         <Setter Property="BorderThickness" Value="1" />
-        <Setter Property="BorderBrush" Value="#3E403F" />
+        <Setter Property="BorderBrush" Value="#383838" />
         <Setter Property="FontFamily" Value="/Assets/Fonts/#Exo 2" />
         <Setter Property="FontWeight" Value="Medium" />
         <Setter Property="FontSize" Value="17" />
@@ -124,11 +104,8 @@
         <Setter Property="HorizontalContentAlignment" Value="Center" />
 
         <Setter Property="Template">
-
             <Setter.Value>
-
                 <ControlTemplate TargetType="Button">
-
                     <Grid>
                         <Border
                             x:Name="mainBorder"
@@ -146,13 +123,10 @@
                                 HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
                                 VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
                                 RecognizesAccessKey="True" />
-
                         </Border>
 
                         <VisualStateManager.VisualStateGroups>
-
                             <VisualStateGroup x:Name="CommonStates">
-
                                 <VisualState x:Name="Normal" />
 
                                 <VisualState x:Name="MouseOver">
@@ -160,8 +134,8 @@
                                         <ColorAnimation
                                             Storyboard.TargetName="mainBorder"
                                             Storyboard.TargetProperty="(Border.Background).(SolidColorBrush.Color)"
-                                            To="#252525"
-                                            Duration="0:0:0.12" />
+                                            To="#191919"
+                                            Duration="0:0:0.05" />
                                     </Storyboard>
                                 </VisualState>
 
@@ -171,19 +145,19 @@
                                         <ColorAnimation
                                             Storyboard.TargetName="mainBorder"
                                             Storyboard.TargetProperty="(Border.Background).(SolidColorBrush.Color)"
-                                            To="#1B1B1B"
+                                            To="#1F1F1F"
                                             Duration="0:0:0.08" />
 
                                         <DoubleAnimation
                                             Storyboard.TargetName="mainBorder"
                                             Storyboard.TargetProperty="RenderTransform.(ScaleTransform.ScaleX)"
-                                            To="0.96"
+                                            To="0.99"
                                             Duration="0:0:0.08" />
 
                                         <DoubleAnimation
                                             Storyboard.TargetName="mainBorder"
                                             Storyboard.TargetProperty="RenderTransform.(ScaleTransform.ScaleY)"
-                                            To="0.96"
+                                            To="0.99"
                                             Duration="0:0:0.08" />
 
                                     </Storyboard>
@@ -206,21 +180,20 @@
                 </ControlTemplate>
 
             </Setter.Value>
-
         </Setter>
 
     </Style>
 
     <Style x:Key="Outputs" TargetType="TextBox">
 
-        <Setter Property="Background" Value="#191919" />
-        <Setter Property="Foreground" Value="#BDBDBD" />
+        <Setter Property="Background" Value="#141414" />
+        <Setter Property="Foreground" Value="#929292" />
         <Setter Property="BorderThickness" Value="1" />
-        <Setter Property="BorderBrush" Value="#3E403F" />
+        <Setter Property="BorderBrush" Value="#383838" />
         <Setter Property="FontFamily" Value="/Assets/Fonts/#Exo 2" />
         <Setter Property="FontWeight" Value="Regular" />
         <Setter Property="FontSize" Value="14" />
-        <Setter Property="Margin" Value="5,0,5,5" />
+
         <Setter Property="Padding" Value="4" />
         <Setter Property="VerticalAlignment" Value="Stretch" />
         <Setter Property="HorizontalAlignment" Value="Stretch" />
@@ -247,14 +220,12 @@
             </Setter.Value>
 
         </Setter>
-
     </Style>
 
     <Style x:Key="WindowControl" TargetType="Button">
         <Setter Property="HorizontalAlignment" Value="Right" />
         <Setter Property="VerticalAlignment" Value="Center" />
         <Setter Property="Background" Value="Transparent" />
-        <Setter Property="Cursor" Value="Hand" />
 
         <Setter Property="Template">
             <Setter.Value>
@@ -310,13 +281,11 @@
         <Setter Property="HorizontalAlignment" Value="Right" />
         <Setter Property="VerticalAlignment" Value="Center" />
         <Setter Property="Background" Value="Transparent" />
-        <Setter Property="Cursor" Value="Hand" />
 
         <Setter Property="Template">
             <Setter.Value>
                 <ControlTemplate TargetType="Button">
                     <Grid x:Name="grid" Background="#01000000">
-                        <!--  Векторная иконка "Закрыть"  -->
                         <Path
                             x:Name="icon"
                             Width="12"
@@ -373,8 +342,6 @@
             </Setter.Value>
         </Setter>
     </Style>
-
-
 
     <Style x:Key="HeaderStyle" TargetType="Button">
 

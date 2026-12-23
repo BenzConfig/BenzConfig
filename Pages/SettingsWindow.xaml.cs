@@ -1,40 +1,33 @@
-﻿using System;
-using System.Globalization;
+﻿using System.Globalization;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
-using System.Windows.Threading;
 
 namespace benzconfig
 {
     public partial class Settings : Window
     {
-        public double SummerPropCity { get; private set; }
-        public double SummerPropHighway { get; private set; }
-        public double SummerRatesCity { get; private set; }
-        public double SummerRatesHighway { get; private set; }
-        public double WinterPropCity { get; private set; }
-        public double WinterPropHighway { get; private set; }
-        public double WinterRatesCity { get; private set; }
-        public double WinterRatesHighway { get; private set; }
+        public SeasonSettings Summer { get; private set; }
+        public SeasonSettings Winter { get; private set; }
 
         private bool _lockSync;
 
-        public Settings(
-            double summerCity, double summerHighway, double summerRateCity, double summerRateHighway,
-            double winterCity, double winterHighway, double winterRateCity, double winterRateHighway)
+        public Settings(SeasonSettings summer, SeasonSettings winter)
         {
             InitializeComponent();
 
-            PropCitySummer.Text = (summerCity * 100).ToString("F0");
-            PropHighwaySummer.Text = (summerHighway * 100).ToString("F0");
-            RatesCitySummer.Text = summerRateCity.ToString(CultureInfo.InvariantCulture);
-            RatesHighwaySummer.Text = summerRateHighway.ToString(CultureInfo.InvariantCulture);
+            Summer = summer;
+            Winter = winter;
 
-            PropCityWinter.Text = (winterCity * 100).ToString("F0");
-            PropHighwayWinter.Text = (winterHighway * 100).ToString("F0");
-            RatesCityWinter.Text = winterRateCity.ToString(CultureInfo.InvariantCulture);
-            RatesHighwayWinter.Text = winterRateHighway.ToString(CultureInfo.InvariantCulture);
+            PropCitySummer.Text = (summer.PropCity * 100).ToString("F0");
+            PropHighwaySummer.Text = (summer.PropHighway * 100).ToString("F0");
+            RatesCitySummer.Text = summer.RateCity.ToString(CultureInfo.InvariantCulture);
+            RatesHighwaySummer.Text = summer.RateHighway.ToString(CultureInfo.InvariantCulture);
+
+            PropCityWinter.Text = (winter.PropCity * 100).ToString("F0");
+            PropHighwayWinter.Text = (winter.PropHighway * 100).ToString("F0");
+            RatesCityWinter.Text = winter.RateCity.ToString(CultureInfo.InvariantCulture);
+            RatesHighwayWinter.Text = winter.RateHighway.ToString(CultureInfo.InvariantCulture);
 
             HookSync();
         }
@@ -52,62 +45,54 @@ namespace benzconfig
         {
             if (_lockSync) return;
 
-            _lockSync = true;
-            _lockSync = false;
-
             if (!TryParsePercent(source.Text, out double v))
-            return;
+                return;
+
+            _lockSync = true;
 
             if (v > 100)
             {
-            v = 100;
-            _lockSync = true;
-            source.Text = "100";
-            source.CaretIndex = source.Text.Length;
-            _lockSync = false;
+                v = 100;
+                source.Text = "100";
+                source.CaretIndex = source.Text.Length;
             }
-
-            if (v < 0)
+            else if (v < 0)
             {
-            v = 0;
-            _lockSync = true;
-            source.Text = "0";
-            source.CaretIndex = source.Text.Length;
-            _lockSync = false;
+                v = 0;
+                source.Text = "0";
+                source.CaretIndex = source.Text.Length;
             }
 
-            _lockSync = true;
             target.Text = (100 - v).ToString("F0", CultureInfo.InvariantCulture);
             _lockSync = false;
         }
 
-        private double P(TextBox t)
-        {
-            double.TryParse(t.Text.Replace(',', '.'), NumberStyles.Any,
-            CultureInfo.InvariantCulture, out double v);
-
-            return v / 100.0;
-        }
+        private double P(TextBox t) => D(t) / 100.0;
 
         private double D(TextBox t)
         {
             double.TryParse(t.Text.Replace(',', '.'), NumberStyles.Any,
-            CultureInfo.InvariantCulture, out double v);
-
+                CultureInfo.InvariantCulture, out double v);
             return v;
         }
 
         private void BtnSave_Click(object sender, RoutedEventArgs e)
         {
-            SummerPropCity = P(PropCitySummer);
-            SummerPropHighway = P(PropHighwaySummer);
-            SummerRatesCity = D(RatesCitySummer);
-            SummerRatesHighway = D(RatesHighwaySummer);
+            Summer = new SeasonSettings
+            {
+                PropCity = P(PropCitySummer),
+                PropHighway = P(PropHighwaySummer),
+                RateCity = D(RatesCitySummer),
+                RateHighway = D(RatesHighwaySummer)
+            };
 
-            WinterPropCity = P(PropCityWinter);
-            WinterPropHighway = P(PropHighwayWinter);
-            WinterRatesCity = D(RatesCityWinter);
-            WinterRatesHighway = D(RatesHighwayWinter);
+            Winter = new SeasonSettings
+            {
+                PropCity = P(PropCityWinter),
+                PropHighway = P(PropHighwayWinter),
+                RateCity = D(RatesCityWinter),
+                RateHighway = D(RatesHighwayWinter)
+            };
 
             DialogResult = true;
             Close();
@@ -118,34 +103,35 @@ namespace benzconfig
         private void Window_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
         {
             if (e.ButtonState == MouseButtonState.Pressed)
-            DragMove();
+                DragMove();
         }
 
         private bool TryParsePercent(string text, out double value)
         {
             return double.TryParse(
-            text.Replace(',', '.'),
-            NumberStyles.Any,
-            CultureInfo.InvariantCulture,
-            out value);
+                text.Replace(',', '.'),
+                NumberStyles.Any,
+                CultureInfo.InvariantCulture,
+                out value);
         }
 
         private void NumberOnly(object sender, TextCompositionEventArgs e)
         {
+            if (string.IsNullOrEmpty(e.Text)) return;
+
             char c = e.Text[0];
             TextBox tb = (TextBox)sender;
 
             if (char.IsDigit(c))
-            return;
+                return;
 
             if (c == '.' || c == ',')
             {
-            e.Handled = tb.Text.Contains('.') || tb.Text.Contains(',');
-            return;
+                e.Handled = tb.Text.Contains('.') || tb.Text.Contains(',');
+                return;
             }
 
             e.Handled = true;
         }
-
     }
 }

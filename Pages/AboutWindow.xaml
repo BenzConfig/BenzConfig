@@ -58,7 +58,7 @@
                         Text="BenzConfig 2.5" />
 
                     <TextBlock
-                        FontFamily="Manrope"
+                        FontFamily="/Assets/Fonts/#Manrope"
                         FontSize="14"
                         FontWeight="Regular">
 
@@ -87,16 +87,16 @@
                     </TextBlock>
 
                     <TextBlock
-                        FontFamily="Manrope"
+                        FontFamily="/Assets/Fonts/#Manrope"
                         FontSize="14"
                         FontWeight="Regular">
 
                         <Run Foreground="#B4B4B4" Text="Веб-сайт " />
 
                         <Hyperlink
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontWeight="Regular"
-                            NavigateUri="https://www.nrgs.tilda.ws"
+                            NavigateUri="https://www.nrgs.tilda.ws/benzconfig"
                             RequestNavigate="Hyperlink_RequestNavigate"
                             TextDecorations="{x:Null}">
                             www.nrgs.tilda.ws
@@ -117,13 +117,13 @@
                     </TextBlock>
 
                     <TextBlock
-                        FontFamily="Manrope"
+                        FontFamily="/Assets/Fonts/#Manrope"
                         FontSize="14"
                         FontWeight="Regular">
                         <Run Foreground="#B4B4B4" Text="Исходник " />
 
                         <Hyperlink
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontWeight="Regular"
                             NavigateUri="https://github.com/BenzConfig/BenzConfig"
                             RequestNavigate="Hyperlink_RequestNavigate"
@@ -148,12 +148,12 @@
 
                     <TextBlock
                         Margin="0,10,0,0"
-                        FontFamily="Manrope"
+                        FontFamily="/Assets/Fonts/#Manrope"
                         FontSize="14"
                         FontWeight="Regular"
                         Foreground="Gray"
                         Opacity="0.6"
-                        Text="© 2024 NRG'S. All right reserved." />
+                        Text="© 2024 NRG Platform" />
 
                 </StackPanel>
 
@@ -164,12 +164,12 @@
                 Margin="10"
                 HorizontalAlignment="Center"
                 VerticalAlignment="Center"
-                FontFamily="Manrope"
-                FontSize="13"
+                FontFamily="/Assets/Fonts/#Manrope Thin"
+                FontSize="14"
                 FontWeight="Light"
                 Foreground="Gray"
-                Opacity="0.4"
-                Text="build 301126 ver 2.5.5" />
+                Opacity="0.5"
+                Text="build 231226 ver 2.5.6" />
 
         </Grid>
     </Border>

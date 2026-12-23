@@ -19,7 +19,7 @@
             <Grid.RowDefinitions>
                 <RowDefinition Height="40" />
                 <RowDefinition Height="*" />
-                <RowDefinition Height="60" />
+                <RowDefinition Height="50" />
             </Grid.RowDefinitions>
 
             <Border Grid.Row="0" Background="#000000">
@@ -43,15 +43,16 @@
                     <TextBlock
                         Margin="0,0,0,0"
                         HorizontalAlignment="Center"
-                        FontFamily="Manrope"
+                        FontFamily="/Assets/Fonts/#Manrope"
                         FontSize="14"
                         Foreground="#888888"
                         Text="Летний режим" />
 
                     <TextBlock
                         Margin="0,10,0,10"
-                        FontFamily="Manrope"
+                        FontFamily="/Assets/Fonts/#Manrope"
                         FontSize="13"
+                        FontWeight="Regular"
                         Foreground="#AFAFAF"
                         Text="Пропорции" />
 
@@ -60,8 +61,9 @@
                         <TextBlock
                             Margin="0,0,27,0"
                             VerticalAlignment="Center"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
+                            FontWeight="Regular"
                             Foreground="#666666"
                             Text="Город" />
 
@@ -69,7 +71,7 @@
                             x:Name="PropCitySummer"
                             Width="200"
                             Height="30"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             FontWeight="Regular"
                             MaxLength="5"
@@ -83,8 +85,9 @@
                         <TextBlock
                             Margin="0,0,20,0"
                             VerticalAlignment="Center"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
+                            FontWeight="Regular"
                             Foreground="#666666"
                             PreviewTextInput="NumberOnly"
                             Text="Трасса" />
@@ -93,7 +96,7 @@
                             x:Name="PropHighwaySummer"
                             Width="200"
                             Height="30"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             FontWeight="Regular"
                             MaxLength="5"
@@ -104,7 +107,7 @@
 
                     <TextBlock
                         Margin="0,10,0,10"
-                        FontFamily="Manrope"
+                        FontFamily="/Assets/Fonts/#Manrope"
                         FontSize="13"
                         Foreground="#AFAFAF"
                         Text="Нормы расхода" />
@@ -114,7 +117,7 @@
                         <TextBlock
                             Margin="0,0,27,0"
                             VerticalAlignment="Center"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             Foreground="#666666"
                             PreviewTextInput="NumberOnly"
@@ -124,7 +127,7 @@
                             x:Name="RatesCitySummer"
                             Width="200"
                             Height="30"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             FontWeight="Regular"
                             PreviewTextInput="NumberOnly"
@@ -137,7 +140,7 @@
                         <TextBlock
                             Margin="0,0,20,0"
                             VerticalAlignment="Center"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             Foreground="#666666"
                             PreviewTextInput="NumberOnly"
@@ -147,7 +150,7 @@
                             x:Name="RatesHighwaySummer"
                             Width="200"
                             Height="30"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             FontWeight="Regular"
                             PreviewTextInput="NumberOnly"
@@ -162,7 +165,7 @@
                     <TextBlock
                         Margin="0,0,0,0"
                         HorizontalAlignment="Center"
-                        FontFamily="Manrope"
+                        FontFamily="/Assets/Fonts/#Manrope"
                         FontSize="14"
                         FontWeight="Regular"
                         Foreground="#888888"
@@ -170,7 +173,7 @@
 
                     <TextBlock
                         Margin="0,10,0,10"
-                        FontFamily="Manrope"
+                        FontFamily="/Assets/Fonts/#Manrope"
                         FontSize="13"
                         Foreground="#AFAFAF"
                         Text="Пропорции" />
@@ -180,7 +183,7 @@
                         <TextBlock
                             Margin="0,0,27,0"
                             VerticalAlignment="Center"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             Foreground="#666666"
                             PreviewTextInput="NumberOnly"
@@ -190,7 +193,7 @@
                             x:Name="PropCityWinter"
                             Width="200"
                             Height="30"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             FontWeight="Regular"
                             MaxLength="5"
@@ -204,7 +207,7 @@
                         <TextBlock
                             Margin="0,0,20,0"
                             VerticalAlignment="Center"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             Foreground="#666666"
                             PreviewTextInput="NumberOnly"
@@ -214,7 +217,7 @@
                             x:Name="PropHighwayWinter"
                             Width="200"
                             Height="30"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             FontWeight="Regular"
                             MaxLength="5"
@@ -225,7 +228,7 @@
 
                     <TextBlock
                         Margin="0,10,0,10"
-                        FontFamily="Manrope"
+                        FontFamily="/Assets/Fonts/#Manrope"
                         FontSize="13"
                         Foreground="#AFAFAF"
                         Text="Нормы расхода" />
@@ -235,7 +238,7 @@
                         <TextBlock
                             Margin="0,0,27,0"
                             VerticalAlignment="Center"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             Foreground="#666666"
                             PreviewTextInput="NumberOnly"
@@ -245,7 +248,7 @@
                             x:Name="RatesCityWinter"
                             Width="200"
                             Height="30"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             FontWeight="Regular"
                             PreviewTextInput="NumberOnly"
@@ -258,7 +261,7 @@
                         <TextBlock
                             Margin="0,0,20,0"
                             VerticalAlignment="Center"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             Foreground="#666666"
                             PreviewTextInput="NumberOnly"
@@ -268,7 +271,7 @@
                             x:Name="RatesHighwayWinter"
                             Width="200"
                             Height="30"
-                            FontFamily="Manrope"
+                            FontFamily="/Assets/Fonts/#Manrope"
                             FontSize="12"
                             FontWeight="Regular"
                             PreviewTextInput="NumberOnly"

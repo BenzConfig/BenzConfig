@@ -1,14 +1,12 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
-	<PropertyGroup Condition="'$(Configuration)'=='Release'">
+
+	<!-- Общие настройки для ВСЕХ конфигураций (Debug и Release) -->
+	<PropertyGroup>
 		<OutputType>WinExe</OutputType>
 		<TargetFramework>net8.0-windows</TargetFramework>
 		<UseWPF>true</UseWPF>
-		<SelfContained>true</SelfContained>
-		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
 		<Nullable>enable</Nullable>
 		<ImplicitUsings>enable</ImplicitUsings>
-		<DebugType>none</DebugType>
-		<DebugSymbols>false</DebugSymbols>
 		<ApplicationIcon>Assets\Images\App.ico</ApplicationIcon>
 		<InvariantGlobalization>false</InvariantGlobalization>
 		<SatelliteResourceLanguages>ru;en</SatelliteResourceLanguages>
@@ -21,12 +19,27 @@
 		<Copyright>© 2024 NRG'S. All rights reserved.</Copyright>
 	</PropertyGroup>
 
+	<!-- Настройки ТОЛЬКО для Release -->
+	<PropertyGroup Condition="'$(Configuration)'=='Release'">
+		<SelfContained>false</SelfContained>
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+		<DebugType>none</DebugType>
+		<DebugSymbols>false</DebugSymbols>
+	</PropertyGroup>
+
 	<ItemGroup>
 		<Resource Include="Assets\**\*" />
 	</ItemGroup>
 
 	<ItemGroup>
 		<PackageReference Include="SharpVectors.Wpf" Version="1.8.6" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="THIRD-PARTY-NOTICES.txt">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</None>
 	</ItemGroup>
 
 </Project>

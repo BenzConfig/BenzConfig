@@ -12,10 +12,7 @@
     WindowStartupLocation="CenterScreen"
     WindowStyle="None">
 
-    <Border
-        Background="#0C0C0C"
-        BorderBrush="#1A1A1A"
-        BorderThickness="1">
+    <Border Background="#0C0C0C">
 
         <Grid>
             <Grid.RowDefinitions>
@@ -29,7 +26,7 @@
                         x:Name="TitleText"
                         Margin="15,0,0,0"
                         VerticalAlignment="Center"
-                        FontFamily="Manrope"
+                        FontFamily="/Assets/Fonts/#Manrope"
                         FontSize="14"
                         Foreground="#787878"
                         Text="Внимание" />
@@ -73,7 +70,7 @@
 
                     <TextBlock
                         x:Name="MessageText"
-                        FontFamily="Manrope"
+                        FontFamily="/Assets/Fonts/#Manrope"
                         FontSize="14"
                         FontWeight="Regular"
                         Foreground="#B4B4B4"
