@@ -10,8 +10,6 @@
 | **GPU** | DirectX 9.0c compatible (Shader Model 2.0) | DirectX 11 / 12 compatible |
 | **Storage** | 20 MB (+ ~160 MB for .NET Runtime) | 200 MB |
 
-> ⚠️ **Important:** You must have [.NET Desktop Runtime 8.0](https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/8.0.34/windowsdesktop-runtime-8.0.34-win-x64.exe) installed on your computer to run this application.
-
 ### Getting Started
 1. Go to the [Releases](../../releases) section on the right
 2. Download the latest executable `BenzConfig 2.5.5.exe`
